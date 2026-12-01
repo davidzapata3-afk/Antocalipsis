@@ -90,7 +90,9 @@ Todo se distorsiona: el mapa se rompe, los edificios se mezclan y nada tiene sen
 
 ## Creadores
 | Nombre | Código | Correo UTP | Usuario GitHub |
+
 | Pablo Espinosa | 1090273064 | pablo.espinosa1@utp.edu.co | HaikuuSun |
+
 | David Zapata | 1001948079 | david.zapata3@utp.edu.co | davidzapata3-afk |
 
 
