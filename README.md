@@ -34,9 +34,6 @@ nivel final y escapa de las hormigas gigantes.
 3. Controles: mouse.
 - Cómo se gana: Debes huir de las hormigas que veas, cuidado con que te piquen, luego de un tiempo, las hormigas se cansan de perseguirte y pasas de nivel
 - Cómo se pierde: Si te alcanza una hormiga y te pica, mueres, se reinicia el nivel
-- 
-## Niveles
-## Niveles
 
 ## Niveles
 
